@@ -1,0 +1,10 @@
+- DE: KDE Plasma 6
+- WM: Kwin
+- Colours: Layan
+- Application Style: Breeze
+- Plasma Style: Breeze
+- Window Decorations: Breeze
+- Icons: Tele
+- Pointers: Femme Soule
+- System Sounds: Ocean
+- Splash Screen: Breeze
