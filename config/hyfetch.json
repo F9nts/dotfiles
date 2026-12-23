@@ -1,0 +1,19 @@
+{
+    "preset": "lesbian",
+    "mode": "rgb",
+    "auto_detect_light_dark": true,
+    "light_dark": "dark",
+    "lightness": 0.80,
+    "lightness_per_theme": null,
+    "color_align": {
+        "mode": "horizontal"
+    },
+    "backend": "fastfetch",
+    "args": null,
+    "distro": null,
+    "pride_month_disable": false,
+    "custom_ascii_path": "/home/user/.config/fastfetch/logo/ascii/a/arch.txt",
+    "custom_presets": null,
+    "palette_glyph": null,
+    "palette_type": null
+}
