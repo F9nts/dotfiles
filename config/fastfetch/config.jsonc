@@ -1,5 +1,11 @@
 {
   "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "logo": {
+    "type": "file",
+    "source": "/home/user/.config/fastfetch/logo/ascii/a/arch.txt",
+    "color": {
+    }
+  },
   "modules": [
     "title",
     "separator",
