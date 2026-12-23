@@ -1,0 +1,46 @@
+[window]
+dimensions = { columns = 130, lines = 40 }
+opacity = 0.9
+
+[colors.primary]
+background = "#000000"
+foreground = "#ffffff"
+
+[font]
+normal = { family = "JetBrainsMono Nerd Font", style = "Regular" }
+bold = { family = "JetBrainsMono Nerd Font", style = "Bold" }
+italic = { family = "JetBrainsMono Nerd Font", style = "Italic" }
+bold_italic = { family = "JetBrainsMono Nerd Font", style = "Bold Italic" }
+size = 13.0
+builtin_box_drawing = false
+
+[colors]
+draw_bold_text_with_bright_colors = true
+
+[colors.cursor]
+text = "#000000"
+cursor = "#ffffff"
+
+[colors.selection]
+text = "#000000"
+background = "#ffffff"
+
+[colors.normal]
+black   = "#000000"
+red     = "#ff5555"
+green   = "#50fa7b"
+yellow  = "#f1fa8c"
+blue    = "#6272a4"
+magenta = "#ff79c6"
+cyan    = "#8be9fd"
+white   = "#bbbbbb"
+
+[colors.bright]
+black   = "#555555"
+red     = "#ff6e6e"
+green   = "#69ff94"
+yellow  = "#ffffa5"
+blue    = "#82aaff"
+magenta = "#ff92df"
+cyan    = "#a4ffff"
+white   = "#ffffff"

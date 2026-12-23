@@ -1,0 +1,16 @@
+cover_art_background = true
+cover_art_blur = 40
+theme = "system"
+discord_presence_upload_cover = true
+channel_mode = "Stereo"
+
+[[local_sources]]
+directories = ["/home/user/Music", "/home/user/.local/share/nicotine/UserShares/Music/"]
+id = "local"
+name = "Local Library"
+
+[equalizer]
+bands = [-1.0, -2.0, -0.0, 0.5, 2.0, 3.5, 3.5, 4.0, 2.5, 3.0]
+enabled = true
+preamp_db = 0.0
+preset = "Flat"

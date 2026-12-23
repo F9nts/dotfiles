@@ -1,0 +1,17 @@
+{
+  "theme": "VSCode Dark Modern",
+  "icon_theme": "VSCode Great Icons Theme",
+  "context_servers": {
+    "rea": {
+      "command": "/usr/sbin/node",
+      "args": [
+        "/home/user/.npm/_npx/9b9809298fe40d2c/node_modules/.bin/rea",
+        "mcp"
+      ],
+      "env": {
+        "HOPPER_LAUNCHER_PATH": "/opt/hopper/bin/Hopper"
+      },
+      "timeout": 450
+    }
+  }
+}
